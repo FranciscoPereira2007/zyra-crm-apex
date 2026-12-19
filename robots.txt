@@ -1,0 +1,34 @@
+# Zyra AI. Public marketing pages are open to search engines and AI agents.
+# App areas (CRM, auth callbacks) are private.
+
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /admin/
+Disallow: /client/
+Disallow: /auth/callback
+Disallow: /auth/reset-password
+Disallow: /team/
+Disallow: /m/
+
+# AI crawlers and answer engines: welcome on public pages.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /client/
+Disallow: /auth/callback
+Disallow: /auth/reset-password
+Disallow: /team/
+Disallow: /m/
+
+Sitemap: https://zyra-ai-crm.pt/sitemap.xml

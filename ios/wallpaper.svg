@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 393 852" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b8dff5"/>
+      <stop offset="35%" stop-color="#7eb8e8"/>
+      <stop offset="65%" stop-color="#5a9fd4"/>
+      <stop offset="100%" stop-color="#9ecfef"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="72%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#d4efff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#7eb8e8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="18%" cy="82%" r="50%">
+      <stop offset="0%" stop-color="#6eb5e8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#4a8fc8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="88%" cy="58%" r="40%">
+      <stop offset="0%" stop-color="#c5e8fa" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#8ecae8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="393" height="852" fill="url(#bg)"/>
+  <ellipse cx="280" cy="140" rx="220" ry="180" fill="url(#glow1)"/>
+  <ellipse cx="90" cy="680" rx="200" ry="160" fill="url(#glow2)"/>
+  <ellipse cx="340" cy="480" rx="150" ry="120" fill="url(#glow3)"/>
+  <path d="M-20 420 Q120 280 280 380 T520 320 L520 900 L-20 900 Z" fill="#8ecae8" opacity="0.35"/>
+  <path d="M80 900 Q200 720 360 800 T393 600 L393 900 Z" fill="#6eb5e8" opacity="0.25"/>
+</svg>

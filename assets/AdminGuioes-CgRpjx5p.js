@@ -1,0 +1,1 @@
+import{A as e}from"./dates-DKdOAaz7.js";import"./index-BBxYfU8Q.js";import{t}from"./DashboardLayout-BiJZzl0D.js";import{n,r}from"./AdminUi-BXz2V030.js";var i=e();function a(){return(0,i.jsx)(t,{children:(0,i.jsxs)(r,{children:[(0,i.jsx)(n,{title:`Guiões`}),(0,i.jsx)(`p`,{role:`status`,className:`text-[13px] text-[var(--z-muted)]`,children:`A carregar`})]})})}export{a as default};

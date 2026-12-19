@@ -1,0 +1,1 @@
+function e(e){return e.length>=132&&e[128]===68&&e[129]===73&&e[130]===67&&e[131]===77}export{e as t};

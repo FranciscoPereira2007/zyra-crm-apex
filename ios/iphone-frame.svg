@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 421 880" fill="none">
+  <defs>
+    <linearGradient id="ti" x1="0%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#d6d6da"/>
+      <stop offset="18%" stop-color="#9a9aa0"/>
+      <stop offset="45%" stop-color="#636369"/>
+      <stop offset="72%" stop-color="#48484e"/>
+      <stop offset="100%" stop-color="#2a2a2e"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-8%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+    <mask id="bezel-mask">
+      <rect width="421" height="880" fill="#fff"/>
+      <rect x="14" y="14" width="393" height="852" rx="48" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="421" height="880" rx="58" fill="url(#ti)" mask="url(#bezel-mask)" filter="url(#sh)"/>
+  <rect x="0.75" y="0.75" width="419.5" height="878.5" rx="57" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+  <rect x="2" y="2" width="417" height="876" rx="56" fill="none" stroke="rgba(0,0,0,0.25)" stroke-width="0.5"/>
+  <rect x="-1" y="128" width="3.5" height="26" rx="1.2" fill="#7a7a80"/>
+  <rect x="-1" y="168" width="3.5" height="48" rx="1.2" fill="#7a7a80"/>
+  <rect x="-1" y="226" width="3.5" height="48" rx="1.2" fill="#7a7a80"/>
+  <rect x="418.5" y="182" width="3.5" height="66" rx="1.2" fill="#7a7a80"/>
+</svg>

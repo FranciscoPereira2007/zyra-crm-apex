@@ -1,0 +1,1 @@
+function e(){return`${`https://rjnfbrameleivgivwovs.supabase.co`.replace(/\/$/,``)}/functions/v1`}export{e as t};
