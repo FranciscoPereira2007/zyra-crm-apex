@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <!-- Primary Meta Tags -->
+    <title>Zyra AI | Agente de voz e CRM para clínicas em Portugal</title>
+    <meta
+      name="description"
+      content="A Zyra atende chamadas e WhatsApp 24/7 em português de Portugal, marca consultas na agenda da clínica e emite faturas certificadas. Peça uma demo."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Zyra AI" />
+    <meta name="theme-color" content="#08090a" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="google-site-verification"
+      content="m2VO9x4TxZzh9sCwfK7Itx8s0MI5kmoILykdvvpKWIs"
+    />
+
+    <!-- Canonical + language -->
+    <link rel="canonical" href="https://zyra-ai.pt/" />
+    <link rel="alternate" hreflang="pt-PT" href="https://zyra-ai-crm.pt/" />
+    <link rel="alternate" hreflang="x-default" href="https://zyra-ai-crm.pt/" />
+    <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
+    <link rel="alternate" type="text/plain" title="llms-full.txt" href="/llms-full.txt" />
+    <link rel="alternate" type="text/markdown" title="Markdown" href="/index.md" />
+
+    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://zyra-ai-crm.pt/" />
+    <meta
+      property="og:title"
+      content="Zyra AI | A receção da sua clínica, sempre a atender"
+    />
+    <meta
+      property="og:description"
+      content="Agente de voz 24/7 em português de Portugal, WhatsApp, agenda e faturação certificada num só CRM para clínicas."
+    />
+    <meta property="og:image" content="https://zyra-ai-crm.pt/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Zyra AI: a receção da sua clínica, sempre a atender"
+    />
+    <meta property="og:locale" content="pt_PT" />
+    <meta property="og:site_name" content="Zyra AI" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Zyra AI | A receção da sua clínica, sempre a atender"
+    />
+    <meta
+      name="twitter:description"
+      content="Agente de voz 24/7 em português de Portugal, WhatsApp, agenda e faturação certificada num só CRM para clínicas."
+    />
+    <meta name="twitter:image" content="https://zyra-ai-crm.pt/og-image.jpg" />
+
+    <!-- Supabase backend preconnect -->
+    <link rel="dns-prefetch" href="https://rjnfbrameleivgivwovs.supabase.co" />
+    <link
+      rel="preconnect"
+      href="https://rjnfbrameleivgivwovs.supabase.co"
+      crossorigin
+    />
+
+    <!-- Font: Inter (variable). Non-render-blocking; system fallback first. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- ponytail: stylesheet normal; o onload inline era bloqueado pelo CSP (script-src-attr) e a Inter nunca carregava. display=swap evita bloquear o texto. -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Favicon (Zyra mark) -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Structured Data: Organization + WebSite + SoftwareApplication
+         TODO (dono): a morada real da Zyra AI ainda não foi fornecida. Quando existir,
+         adicionar ao Organization ao lado de addressCountry os campos
+         "streetAddress", "addressLocality" e "addressPostalCode". Não inventar morada. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["Organization", "ProfessionalService"],
+            "@id": "https://zyra-ai-crm.pt/#org",
+            "name": "Zyra AI",
+            "url": "https://zyra-ai-crm.pt/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://zyra-ai-crm.pt/zyra-logo.png",
+              "width": 1024,
+              "height": 1024
+            },
+            "description": "CRM com agente de voz para clínicas em Portugal: atende chamadas e WhatsApp 24/7 em português de Portugal, marca consultas e emite faturas certificadas.",
+            "email": "ola@zyra-ai-crm.pt",
+            "address": { "@type": "PostalAddress", "addressCountry": "PT" },
+            "areaServed": { "@type": "Country", "name": "Portugal" },
+            "sameAs": ["https://zyra-ai.pt", "https://www.linkedin.com/company/110451415/", "https://www.instagram.com/zyraai.pt/"],
+            "knowsLanguage": ["pt-PT"],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "ola@zyra-ai-crm.pt",
+              "availableLanguage": ["Portuguese"]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://zyra-ai-crm.pt/#website",
+            "url": "https://zyra-ai-crm.pt/",
+            "name": "Zyra AI",
+            "inLanguage": "pt-PT",
+            "publisher": { "@id": "https://zyra-ai-crm.pt/#org" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://zyra-ai-crm.pt/#app",
+            "name": "Zyra AI CRM",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "CRM para clínicas",
+            "operatingSystem": "Web, iOS",
+            "url": "https://zyra-ai-crm.pt/",
+            "inLanguage": "pt-PT",
+            "image": "https://zyra-ai-crm.pt/og-image.jpg",
+            "publisher": { "@id": "https://zyra-ai-crm.pt/#org" },
+            "description": "Agente de voz 24/7 em português de Portugal, WhatsApp, agenda, pacientes e faturação certificada pela AT num só CRM para clínicas.",
+            "featureList": [
+              "Agente de voz que atende chamadas 24/7 em PT-PT",
+              "Atendimento e marcações por WhatsApp",
+              "Agenda sincronizada com Google Calendar e Cal.com",
+              "Lembretes automáticos de consultas",
+              "Faturação certificada AT via InvoiceXpress e SAF-T",
+              "Ficha do paciente com histórico e consentimentos RGPD",
+              "Relatórios de consultas, presenças e receita"
+            ],
+            "offers": {
+              "@type": "AggregateOffer",
+              "priceCurrency": "EUR",
+              "lowPrice": 349,
+              "highPrice": 1290,
+              "offerCount": 3,
+              "offers": [
+              {
+                "@type": "Offer",
+                "name": "Zyra AI Essencial",
+                "description": "1 a 2 profissionais, 400 minutos de voz, 500 conversas de WhatsApp, mensal sem IVA",
+                "price": 349,
+                "priceCurrency": "EUR",
+                "priceSpecification": { "@type": "UnitPriceSpecification", "price": 349, "priceCurrency": "EUR", "unitCode": "MON", "valueAddedTaxIncluded": false },
+                "url": "https://zyra-ai.pt/#precos"
+              },
+              {
+                "@type": "Offer",
+                "name": "Zyra AI Clínica",
+                "description": "3 a 5 profissionais, 1 000 minutos de voz, 1 500 conversas de WhatsApp, mensal sem IVA",
+                "price": 649,
+                "priceCurrency": "EUR",
+                "priceSpecification": { "@type": "UnitPriceSpecification", "price": 649, "priceCurrency": "EUR", "unitCode": "MON", "valueAddedTaxIncluded": false },
+                "url": "https://zyra-ai.pt/#precos"
+              },
+              {
+                "@type": "Offer",
+                "name": "Zyra AI Grupo",
+                "description": "6 a 10 profissionais ou várias moradas, 2 500 minutos, 4 000 conversas, mensal sem IVA",
+                "price": 1290,
+                "priceCurrency": "EUR",
+                "priceSpecification": { "@type": "UnitPriceSpecification", "price": 1290, "priceCurrency": "EUR", "unitCode": "MON", "valueAddedTaxIncluded": false },
+                "url": "https://zyra-ai.pt/#precos"
+              }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+    <!-- Fundo escuro desde o primeiro frame: landing "/" e interior do CRM -->
+    <script>
+      (function () {
+        try {
+          if (location.pathname === "/") {
+            var z = document.documentElement;
+            z.style.background = "#08090a";
+            z.style.colorScheme = "dark";
+            z.classList.add("zyra-boot-dark");
+            return;
+          }
+          if (
+            /^\/(client|admin)(\/|$)/.test(location.pathname) &&
+            localStorage.getItem("zyra-theme") !== "light"
+          ) {
+            var d = document.documentElement;
+            d.style.background = "#0d0d0f";
+            d.style.colorScheme = "dark";
+            d.classList.add("zyra-boot-dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      /* Landing: igual ao --bg do site.css; o CRM repinta o html inline com
+         #0d0d0f, por isso esta regra partilhada tem o tom da landing. */
+      html.zyra-boot-dark,
+      html.zyra-boot-dark body {
+        background: #08090a;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-BBxYfU8Q.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DAXXjFlN.js">
+    <link rel="modulepreload" crossorigin href="/assets/dates-DKdOAaz7.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-DmrCmSSr.js">
+    <link rel="modulepreload" crossorigin href="/assets/radix-Bsu6G9sM.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-fGi-GHJN.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-Cdv8CWsI.js">
+    <link rel="modulepreload" crossorigin href="/assets/supabase-CFBwZnS0.js">
+    <link rel="modulepreload" crossorigin href="/assets/client-BryVFcE6.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-DqXBHO1Q.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-Czpn1I53.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CBL-vgmg.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Prerendered landing only belongs on "/". Remove before first paint elsewhere.
+      if (location.pathname !== "/") {
+        var s = document.getElementById("ssr-shell");
+        if (s) s.remove();
+      }
+    </script>
+    <!-- Cache buster: force-clear stale SW + caches once per release -->
+    <script>
+      (function () {
+        try {
+          var BUILD = "2026-10-24-bordas-escuras-ritmo";
+          var k = "_zyra_build";
+          if (localStorage.getItem(k) !== BUILD) {
+            localStorage.setItem(k, BUILD);
+            if ("serviceWorker" in navigator) {
+              navigator.serviceWorker.getRegistrations().then(function (rs) {
+                rs.forEach(function (r) {
+                  r.unregister();
+                });
+              });
+            }
+            if (typeof caches !== "undefined" && caches.keys) {
+              caches.keys().then(function (keys) {
+                keys.forEach(function (key) {
+                  caches.delete(key);
+                });
+              });
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </body>
+</html>
