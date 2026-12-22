@@ -14,10 +14,10 @@
     <meta name="mobile-web-app-capable" content="yes" />
 
     <!-- Primary Meta Tags -->
-    <title>Zyra AI | Agente de voz e CRM para clínicas em Portugal</title>
+    <title>Zyra AI CRM | Software para clínicas com rececionista IA</title>
     <meta
       name="description"
-      content="A Zyra atende chamadas e WhatsApp 24/7 em português de Portugal, marca consultas na agenda da clínica e emite faturas certificadas. Peça uma demo."
+      content="Zyra AI CRM: agenda, ficha do paciente, lembretes e faturação certificada, com uma rececionista IA que atende o telefone e o WhatsApp da clínica. Desde 349 € por mês."
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="author" content="Zyra AI" />
@@ -29,7 +29,7 @@
     />
 
     <!-- Canonical + language -->
-    <link rel="canonical" href="https://zyra-ai.pt/" />
+    <link rel="canonical" href="https://zyra-ai-crm.pt/" />
     <link rel="alternate" hreflang="pt-PT" href="https://zyra-ai-crm.pt/" />
     <link rel="alternate" hreflang="x-default" href="https://zyra-ai-crm.pt/" />
     <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
@@ -78,14 +78,7 @@
       crossorigin
     />
 
-    <!-- Font: Inter (variable). Non-render-blocking; system fallback first. -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- ponytail: stylesheet normal; o onload inline era bloqueado pelo CSP (script-src-attr) e a Inter nunca carregava. display=swap evita bloquear o texto. -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap"
-      rel="stylesheet"
-    />
+    <!-- Letra: Geist, alojada no build (src/styles/zyra-fonts.css). Sem pedidos a servidores de fontes. -->
 
     <!-- Favicon (Zyra mark) -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
@@ -94,58 +87,61 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
 
-    <!-- Structured Data: Organization + WebSite + SoftwareApplication
-         TODO (dono): a morada real da Zyra AI ainda não foi fornecida. Quando existir,
-         adicionar ao Organization ao lado de addressCountry os campos
-         "streetAddress", "addressLocality" e "addressPostalCode". Não inventar morada. -->
+    <!-- Dados estruturados. A Organization é a MESMA entidade do site oficial (@id em zyra-ai.pt):
+         as IA liam duas empresas diferentes, com emails e prazos diferentes. Este domínio é o produto
+         (SoftwareApplication "Zyra AI CRM"). Os preços têm de bater com zyra-ai.pt (349, 649, 1 290).
+         TODO (dono): quando houver morada completa, juntar "streetAddress" e "postalCode". Não inventar. -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
           {
             "@type": ["Organization", "ProfessionalService"],
-            "@id": "https://zyra-ai-crm.pt/#org",
+            "@id": "https://zyra-ai.pt/#organization",
             "name": "Zyra AI",
-            "url": "https://zyra-ai-crm.pt/",
+            "url": "https://zyra-ai.pt",
             "logo": {
               "@type": "ImageObject",
               "url": "https://zyra-ai-crm.pt/zyra-logo.png",
               "width": 1024,
               "height": 1024
             },
-            "description": "CRM com agente de voz para clínicas em Portugal: atende chamadas e WhatsApp 24/7 em português de Portugal, marca consultas e emite faturas certificadas.",
-            "email": "ola@zyra-ai-crm.pt",
-            "address": { "@type": "PostalAddress", "addressCountry": "PT" },
+            "description": "Empresa portuguesa, de Leiria, que faz a rececionista IA de voz e WhatsApp para clínicas e o Zyra AI CRM onde esse trabalho fica registado.",
+            "email": "contact@zyra-ai.pt",
+            "telephone": "+351 919 657 717",
+            "address": { "@type": "PostalAddress", "addressLocality": "Leiria", "addressCountry": "PT" },
             "areaServed": { "@type": "Country", "name": "Portugal" },
-            "sameAs": ["https://zyra-ai.pt", "https://www.linkedin.com/company/110451415/", "https://www.instagram.com/zyraai.pt/"],
+            "sameAs": ["https://zyra-ai-crm.pt", "https://www.linkedin.com/company/110451415/", "https://www.instagram.com/zyraai.pt/"],
             "knowsLanguage": ["pt-PT"],
             "contactPoint": {
               "@type": "ContactPoint",
               "contactType": "sales",
-              "email": "ola@zyra-ai-crm.pt",
-              "availableLanguage": ["Portuguese"]
+              "email": "contact@zyra-ai.pt",
+              "telephone": "+351 919 657 717",
+              "availableLanguage": ["Portuguese", "English"]
             }
           },
           {
             "@type": "WebSite",
             "@id": "https://zyra-ai-crm.pt/#website",
             "url": "https://zyra-ai-crm.pt/",
-            "name": "Zyra AI",
+            "name": "Zyra AI CRM",
             "inLanguage": "pt-PT",
-            "publisher": { "@id": "https://zyra-ai-crm.pt/#org" }
+            "publisher": { "@id": "https://zyra-ai.pt/#organization" }
           },
           {
             "@type": "SoftwareApplication",
             "@id": "https://zyra-ai-crm.pt/#app",
             "name": "Zyra AI CRM",
             "applicationCategory": "BusinessApplication",
-            "applicationSubCategory": "CRM para clínicas",
+            "applicationSubCategory": "CRM e software de gestão para clínicas",
             "operatingSystem": "Web, iOS",
             "url": "https://zyra-ai-crm.pt/",
             "inLanguage": "pt-PT",
             "image": "https://zyra-ai-crm.pt/og-image.jpg",
-            "publisher": { "@id": "https://zyra-ai-crm.pt/#org" },
-            "description": "Agente de voz 24/7 em português de Portugal, WhatsApp, agenda, pacientes e faturação certificada pela AT num só CRM para clínicas.",
+            "publisher": { "@id": "https://zyra-ai.pt/#organization" },
+            "isPartOf": { "@type": "Service", "name": "Zyra AI, rececionista IA para clínicas", "url": "https://zyra-ai.pt" },
+            "description": "Software para clínicas em Portugal: agenda, ficha do paciente, lembretes e faturação certificada pela AT, com uma rececionista IA que atende o telefone e o WhatsApp 24/7 em português de Portugal.",
             "featureList": [
               "Agente de voz que atende chamadas 24/7 em PT-PT",
               "Atendimento e marcações por WhatsApp",
@@ -153,6 +149,7 @@
               "Lembretes automáticos de consultas",
               "Faturação certificada AT via InvoiceXpress e SAF-T",
               "Ficha do paciente com histórico e consentimentos RGPD",
+              "Odontograma, planos de tratamento e orçamentos para medicina dentária",
               "Relatórios de consultas, presenças e receita"
             ],
             "offers": {
@@ -226,18 +223,18 @@
         background: #08090a;
       }
     </style>
-    <script type="module" crossorigin src="/assets/index-BBxYfU8Q.js"></script>
+    <script type="module" crossorigin src="/assets/index-BD40wCvS.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DAXXjFlN.js">
     <link rel="modulepreload" crossorigin href="/assets/dates-DKdOAaz7.js">
-    <link rel="modulepreload" crossorigin href="/assets/query-DmrCmSSr.js">
-    <link rel="modulepreload" crossorigin href="/assets/radix-Bsu6G9sM.js">
-    <link rel="modulepreload" crossorigin href="/assets/react-fGi-GHJN.js">
-    <link rel="modulepreload" crossorigin href="/assets/icons-Cdv8CWsI.js">
-    <link rel="modulepreload" crossorigin href="/assets/supabase-CFBwZnS0.js">
-    <link rel="modulepreload" crossorigin href="/assets/client-BryVFcE6.js">
-    <link rel="modulepreload" crossorigin href="/assets/dist-DqXBHO1Q.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-DXGNoFnR.js">
+    <link rel="modulepreload" crossorigin href="/assets/radix-DBYiDQYe.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-DqlsrJhe.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-BT8RFuD6.js">
+    <link rel="modulepreload" crossorigin href="/assets/supabase-DggEHhky.js">
+    <link rel="modulepreload" crossorigin href="/assets/client-BGvQhARi.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-DwHZmOTw.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-Czpn1I53.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CBL-vgmg.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-mQnycwwP.css">
   <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
   <body>
     <div id="root"></div>
